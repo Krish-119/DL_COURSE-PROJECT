@@ -1,0 +1,93 @@
+{
+  "name": "ASVspoof 5 Track 1 speaker-paired pilot",
+  "split": "Fresh external test",
+  "provenance": "Balanced ASVspoof 5 English evaluation subset with genuine/spoof pairs by speaker, one trial per label per speaker. Selected before scoring. Thresholds fixed from the separate ASVspoof 2019 LA calibration split.",
+  "dataset": "ASVspoof 5",
+  "manifest_sha256": "dffde6fa0a9cc0e9107e638de1c200ede6db320dac0ca5611d107225979c57f0",
+  "torch": "2.16.0+cpu",
+  "threads": 4,
+  "primary": "M1-Codec minus M1-Clean macro F1",
+  "threshold_rule": "Fixed using a 5% genuine false-flag target on separate calibration IDs",
+  "models": {
+    "M1-Clean": {
+      "best_epoch": 6,
+      "weights_sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+      "threshold": -0.9702148437499999,
+      "cal_scores_sha256": "44f789a7cc457d6bc2801c4a27acf9c0927acc6fe2318cad1207bcceac7cc39a",
+      "settings_sha256": "8785bc90861df7c77a76e1e0d4dc06addfa176565636602ddcf1af50c2bd431b",
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.65,
+          "dev_eer": 0.5
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.325,
+          "dev_eer": 0.25
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.21666666666666667,
+          "dev_eer": 0.16666666666666666
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.1625,
+          "dev_eer": 0.125
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.13,
+          "dev_eer": 0.1
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.10833333333333334,
+          "dev_eer": 0.08333333333333333
+        }
+      ]
+    },
+    "M1-Codec": {
+      "best_epoch": 6,
+      "weights_sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+      "threshold": -0.9702148437499999,
+      "cal_scores_sha256": "44f789a7cc457d6bc2801c4a27acf9c0927acc6fe2318cad1207bcceac7cc39a",
+      "settings_sha256": "3cfd84b2fbc58026e156df4eff4dd989ca63d00f5b511c099230e1bc3f91ae7f",
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.65,
+          "dev_eer": 0.5
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.325,
+          "dev_eer": 0.25
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.21666666666666667,
+          "dev_eer": 0.16666666666666666
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.1625,
+          "dev_eer": 0.125
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.13,
+          "dev_eer": 0.1
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.10833333333333334,
+          "dev_eer": 0.08333333333333333
+        }
+      ]
+    }
+  },
+  "evaluator_sha256": "6a4202d4336235d64a39249013da4e0970fbc6a3a05c0a1f007af08880573232",
+  "window_sha256": "1ac272001ff09fdcc3960221f6acf26fa3de023b52cf33ab56d24c80f335f448"
+}

@@ -1,0 +1,29 @@
+Audio deepfake detection | Lab guide
+
+1. Extract the outer Audio_Deepfake_Lab.zip once. Leave Lab_Data.zip zipped.
+2. To study without running anything, open Open_First.html in Chrome.
+3. For Google Colab, visit https://colab.research.google.com and choose File > Upload notebook.
+   Select Audio_Deepfake_Detection_Complete_Research_Notebook.ipynb.
+   Choose Runtime > Run all. When prompted select Lab_Data.zip.
+4. In section 1, select Upload and rerun the cell for live predictions.
+   The first example is a genuine recording that all three models misclassify.
+   Use this to discuss false positives. To refresh the charts run from section 1 to the end.
+5. For your own labelled group, enable evaluate_uploads in section 9.1.
+   Choose human_01.wav, generated_01.wav etc. Use accurate labels and both classes.
+6. In section 10, enable download_report to download your results.
+   Example_Report.zip is an example from the default run.
+   The Executed notebook includes all example answers. The plain notebook starts clean.
+
+Local Jupyter option
+Keep Lab_Data.zip alongside the notebook in your working directory.
+Use a fresh Python environment with Jupyter, CPU PyTorch, numpy, scipy, pandas,
+scikit-learn, matplotlib, soundfile and praat-parselmouth. Run the notebook with
+that kernel. Edit form variables directly outside Colab. Local uploads take paths
+separated by |. The report cell prints the temporary report location.
+
+Scope
+No training or changes to the demo are needed. Lab_Data.zip contains 128 ASVspoof 5
+pilot clips plus code, model weights, original scores and training records.
+The full training corpus is not part of this notebook. Respect source dataset terms
+before redistributing any recordings, including those embedded in the saved example.
+Only upload files to Colab if you have permission to process them there.

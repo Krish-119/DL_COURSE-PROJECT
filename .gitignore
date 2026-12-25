@@ -1,0 +1,21 @@
+# Local environments and caches
+work/dl-env/
+**/__pycache__/
+**/.pytest_cache/
+**/.ipynb_checkpoints/
+**/node_modules/
+
+# Local execution logs and transient files
+work/*.log
+work/*.txt
+work/check_*.png
+work/make_lab.py
+work/execute_lab.py
+work/test_lab.py
+work/check_custom.py
+work/run_lab.sh
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+

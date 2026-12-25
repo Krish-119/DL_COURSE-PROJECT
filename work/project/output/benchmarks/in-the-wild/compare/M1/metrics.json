@@ -1,0 +1,124 @@
+{
+  "n_trials": 1200,
+  "n_bonafide": 600,
+  "n_spoof": 600,
+  "ai_prevalence": 0.5,
+  "calibration_available": true,
+  "calibration_reason": "grouped out-of-fold calibration passed",
+  "eer": 0.435,
+  "eer_threshold_ai_margin": 1.408203125,
+  "mindcf": 1.0,
+  "mindcf_threshold_ai_margin": 7.538109375,
+  "mindcf_cost_model": {
+    "pi_spoof": 0.05,
+    "c_miss": 1.0,
+    "c_fa": 10.0
+  },
+  "roc_auc": 0.6043652777777778,
+  "pr_auc": 0.5551874434376118,
+  "average_precision": 0.556494654871806,
+  "actdcf": 1.5454999999999999,
+  "actdcf_bayes_llr_threshold": -0.6418538861723948,
+  "cllr": 2.5223597140396143,
+  "brier": 0.3794100385421825,
+  "nll": 1.7483665241445396,
+  "ece": 0.3599284928588429,
+  "reliability_bins": [
+    {
+      "bin": 0,
+      "count": 120,
+      "mean_p_ai": 0.2813915704737226,
+      "empirical_ai_freq": 0.25
+    },
+    {
+      "bin": 1,
+      "count": 120,
+      "mean_p_ai": 0.6598008546593249,
+      "empirical_ai_freq": 0.325
+    },
+    {
+      "bin": 2,
+      "count": 120,
+      "mean_p_ai": 0.8276996314994195,
+      "empirical_ai_freq": 0.45
+    },
+    {
+      "bin": 3,
+      "count": 120,
+      "mean_p_ai": 0.9156897012962057,
+      "empirical_ai_freq": 0.6
+    },
+    {
+      "bin": 4,
+      "count": 120,
+      "mean_p_ai": 0.9565270595076026,
+      "empirical_ai_freq": 0.55
+    },
+    {
+      "bin": 5,
+      "count": 120,
+      "mean_p_ai": 0.9773105046050043,
+      "empirical_ai_freq": 0.5833333333333334
+    },
+    {
+      "bin": 6,
+      "count": 120,
+      "mean_p_ai": 0.9881583883854664,
+      "empirical_ai_freq": 0.525
+    },
+    {
+      "bin": 7,
+      "count": 120,
+      "mean_p_ai": 0.9946791021012488,
+      "empirical_ai_freq": 0.5416666666666666
+    },
+    {
+      "bin": 8,
+      "count": 120,
+      "mean_p_ai": 0.99833064894899,
+      "empirical_ai_freq": 0.6
+    },
+    {
+      "bin": 9,
+      "count": 120,
+      "mean_p_ai": 0.9996974671114432,
+      "empirical_ai_freq": 0.575
+    }
+  ],
+  "operating_threshold_source": "calibrated_llr_0",
+  "binary": {
+    "threshold_ai_margin": -1.1739541205975117,
+    "tp": 570,
+    "tn": 86,
+    "fp": 514,
+    "fn": 30,
+    "accuracy": 0.5466666666666666,
+    "balanced_accuracy": 0.5466666666666666,
+    "precision": 0.525830258302583,
+    "recall": 0.95,
+    "specificity": 0.14333333333333334,
+    "f1": 0.6769596199524941,
+    "fpr": 0.8566666666666667,
+    "fnr": 0.05,
+    "mcc": 0.1579226384671463,
+    "confusion_matrix_row_norm": [
+      [
+        0.14333333333333334,
+        0.8566666666666667
+      ],
+      [
+        0.05,
+        0.95
+      ]
+    ]
+  },
+  "dataset": "In-the-Wild (1200-trial audit)",
+  "model": "M1",
+  "weights_sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+  "spoof_generator_slices": {
+    "unknown": {
+      "spoof_trials": 600,
+      "fnr": 0.05
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "385020012",
+  "status": "Six epochs completed. Live upload detector enabled. MLAAD-tiny and ASVspoof 5 pilots evaluated.",
+  "epoch": 6,
+  "seed": 7,
+  "parameters": 298187,
+  "dataset": "ASVspoof 2019 LA development selection",
+  "selection_trials": 2048,
+  "raw_argmax_accuracy": 0.89013671875,
+  "raw_argmax_macro_f1": 0.7697085824033968,
+  "raw_argmax_balanced_accuracy": 0.9373915307185006,
+  "dev_eer": 0.03488372093023251,
+  "counts": {
+    "real_correct": 171,
+    "real_as_fake": 1,
+    "fake_correct": 1652,
+    "fake_as_real": 224
+  },
+  "m2_path": "runs/m2-kaggle-385020012/m2-gate-s7-e6/epoch-006/weights.pt",
+  "selected_B0_M1": {
+    "B0": {
+      "path": "checkpoints/B0/weights.pt",
+      "sha256": "570efe2abb7c672c928ff3dbe7e15f72b5a326e6f75a1097393f5c5479313ec1"
+    },
+    "M1": {
+      "path": "checkpoints/M1/weights.pt",
+      "sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405"
+    }
+  },
+  "live_threshold": 0.0,
+  "calibrated": false,
+  "asv5_report": "v3/results/asv5-four/RESULTS.md",
+  "asv5_macro_f1": 0.4965315025387971
+}

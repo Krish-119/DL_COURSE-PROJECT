@@ -1,0 +1,65 @@
+{
+  "n_trials": 128,
+  "n_bonafide": 64,
+  "n_spoof": 64,
+  "ai_prevalence": 0.5,
+  "calibration_available": false,
+  "calibration_reason": "not_provided",
+  "eer": 0.28125,
+  "eer_threshold_ai_margin": -1.7731791138648987,
+  "mindcf": 0.559375,
+  "mindcf_threshold_ai_margin": -0.7765305998424689,
+  "mindcf_cost_model": {
+    "pi_spoof": 0.05,
+    "c_miss": 1.0,
+    "c_fa": 10.0
+  },
+  "roc_auc": 0.81005859375,
+  "pr_auc": 0.8491146796796772,
+  "average_precision": 0.8501881464706631,
+  "actdcf": null,
+  "cllr": null,
+  "brier": null,
+  "nll": null,
+  "ece": null,
+  "reliability_bins": [],
+  "operating_threshold_source": "raw_argmax",
+  "binary": {
+    "threshold_ai_margin": 0.0,
+    "tp": 19,
+    "tn": 64,
+    "fp": 0,
+    "fn": 45,
+    "accuracy": 0.6484375,
+    "balanced_accuracy": 0.6484375,
+    "precision": 1.0,
+    "recall": 0.296875,
+    "specificity": 1.0,
+    "f1": 0.4578313253012048,
+    "fpr": 0.0,
+    "fnr": 0.703125,
+    "mcc": 0.41750679827459647,
+    "confusion_matrix_row_norm": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.703125,
+        0.296875
+      ]
+    ],
+    "macro_f1": 0.5988578591823943,
+    "genuine_f1": 0.7398843930635838,
+    "genuine_precision": 0.5871559633027523,
+    "genuine_recall": 1.0,
+    "spoof_f1": 0.4578313253012048
+  },
+  "latency_ms": {
+    "p50": 1046.6990870000643,
+    "p95": 1401.382550799991
+  },
+  "coverage": 1.0,
+  "multi_window_trials": 105,
+  "scores_sha256": "45b88dc88c569a8ca0b10da6e83aca4916fd139f2e9119222bc294d3651dfc7f"
+}

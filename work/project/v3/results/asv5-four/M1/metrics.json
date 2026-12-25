@@ -1,0 +1,91 @@
+{
+  "n_trials": 128,
+  "n_bonafide": 64,
+  "n_spoof": 64,
+  "ai_prevalence": 0.5,
+  "calibration_available": false,
+  "calibration_reason": "not_provided",
+  "eer": 0.25,
+  "eer_threshold_ai_margin": 2.598772406578064,
+  "mindcf": 0.546875,
+  "mindcf_threshold_ai_margin": 5.217133045196533,
+  "mindcf_cost_model": {
+    "pi_spoof": 0.05,
+    "c_miss": 1.0,
+    "c_fa": 10.0
+  },
+  "roc_auc": 0.8134765625,
+  "pr_auc": 0.8506501735554222,
+  "average_precision": 0.8517029506966973,
+  "actdcf": null,
+  "cllr": null,
+  "brier": null,
+  "nll": null,
+  "ece": null,
+  "reliability_bins": [],
+  "operating_threshold_source": "raw_argmax",
+  "binary": {
+    "threshold_ai_margin": 0.0,
+    "tp": 60,
+    "tn": 20,
+    "fp": 44,
+    "fn": 4,
+    "accuracy": 0.625,
+    "balanced_accuracy": 0.625,
+    "precision": 0.5769230769230769,
+    "recall": 0.9375,
+    "specificity": 0.3125,
+    "f1": 0.7142857142857143,
+    "fpr": 0.6875,
+    "fnr": 0.0625,
+    "mcc": 0.32025630761017426,
+    "confusion_matrix_row_norm": [
+      [
+        0.3125,
+        0.6875
+      ],
+      [
+        0.0625,
+        0.9375
+      ]
+    ],
+    "macro_f1": 0.5844155844155844,
+    "genuine_f1": 0.45454545454545453,
+    "genuine_precision": 0.8333333333333334,
+    "genuine_recall": 0.3125,
+    "spoof_f1": 0.7142857142857143
+  },
+  "archived_threshold_audit": {
+    "threshold_ai_margin": -1.1739541205975117,
+    "tp": 62,
+    "tn": 12,
+    "fp": 52,
+    "fn": 2,
+    "accuracy": 0.578125,
+    "balanced_accuracy": 0.578125,
+    "precision": 0.543859649122807,
+    "recall": 0.96875,
+    "specificity": 0.1875,
+    "f1": 0.6966292134831461,
+    "fpr": 0.8125,
+    "fnr": 0.03125,
+    "mcc": 0.25031308716087947,
+    "confusion_matrix_row_norm": [
+      [
+        0.1875,
+        0.8125
+      ],
+      [
+        0.03125,
+        0.96875
+      ]
+    ]
+  },
+  "latency_ms": {
+    "p50": 574.0447779971873,
+    "p95": 663.8764606492259
+  },
+  "coverage": 1.0,
+  "multi_window_trials": 0,
+  "scores_sha256": "d4cd484ca28f3dfd3b3fd55ff3fc03cb5ea909ccc47e3e64472adec823b51925"
+}

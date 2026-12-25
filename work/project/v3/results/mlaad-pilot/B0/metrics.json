@@ -1,0 +1,91 @@
+{
+  "n_trials": 128,
+  "n_bonafide": 64,
+  "n_spoof": 64,
+  "ai_prevalence": 0.5,
+  "calibration_available": false,
+  "calibration_reason": "not_provided",
+  "eer": 0.328125,
+  "eer_threshold_ai_margin": -0.9505947828292847,
+  "mindcf": 0.6515625,
+  "mindcf_threshold_ai_margin": -0.014467354863882065,
+  "mindcf_cost_model": {
+    "pi_spoof": 0.05,
+    "c_miss": 1.0,
+    "c_fa": 10.0
+  },
+  "roc_auc": 0.702880859375,
+  "pr_auc": 0.7731159296766412,
+  "average_precision": 0.7748198169320442,
+  "actdcf": null,
+  "cllr": null,
+  "brier": null,
+  "nll": null,
+  "ece": null,
+  "reliability_bins": [],
+  "operating_threshold_source": "raw_argmax",
+  "binary": {
+    "threshold_ai_margin": 0.0,
+    "tp": 27,
+    "tn": 61,
+    "fp": 3,
+    "fn": 37,
+    "accuracy": 0.6875,
+    "balanced_accuracy": 0.6875,
+    "precision": 0.9,
+    "recall": 0.421875,
+    "specificity": 0.953125,
+    "f1": 0.574468085106383,
+    "fpr": 0.046875,
+    "fnr": 0.578125,
+    "mcc": 0.4426266681379905,
+    "confusion_matrix_row_norm": [
+      [
+        0.953125,
+        0.046875
+      ],
+      [
+        0.578125,
+        0.421875
+      ]
+    ],
+    "macro_f1": 0.6637772524297347,
+    "genuine_f1": 0.7530864197530864,
+    "genuine_precision": 0.6224489795918368,
+    "genuine_recall": 0.953125,
+    "spoof_f1": 0.574468085106383
+  },
+  "archived_threshold_audit": {
+    "threshold_ai_margin": -1.2975676654072557,
+    "tp": 49,
+    "tn": 29,
+    "fp": 35,
+    "fn": 15,
+    "accuracy": 0.609375,
+    "balanced_accuracy": 0.609375,
+    "precision": 0.5833333333333334,
+    "recall": 0.765625,
+    "specificity": 0.453125,
+    "f1": 0.6621621621621622,
+    "fpr": 0.546875,
+    "fnr": 0.234375,
+    "mcc": 0.23028309323591914,
+    "confusion_matrix_row_norm": [
+      [
+        0.453125,
+        0.546875
+      ],
+      [
+        0.234375,
+        0.765625
+      ]
+    ]
+  },
+  "latency_ms": {
+    "p50": 389.5450585000333,
+    "p95": 516.1001782499766
+  },
+  "coverage": 1.0,
+  "multi_window_trials": 0,
+  "scores_sha256": "a1ebca0716ecd68d7555d29d5fc615d7cee26b2fc1ffa286a2564a40453c141e"
+}

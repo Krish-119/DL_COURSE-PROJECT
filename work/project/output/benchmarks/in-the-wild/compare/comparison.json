@@ -1,0 +1,39 @@
+{
+  "dataset": "In-the-Wild (1200-trial audit)",
+  "trials": 1200,
+  "groups": 54,
+  "freeze_sha256": "7a74aa0d446246c234f53ba8c35bfe2238ca8a38e2588d65c0069c02c64a4b9c",
+  "paired_bootstrap": {
+    "unit": "cluster",
+    "n_groups": 54,
+    "n_boot": 2000,
+    "valid_replicates": 2000,
+    "skipped_single_class": 0,
+    "status": "ok",
+    "eer_a_ci95": [
+      0.3222976028519576,
+      0.4250496039565938
+    ],
+    "eer_b_ci95": [
+      0.3802885246418391,
+      0.502085774024183
+    ],
+    "delta_eer_b_minus_a_ci95": [
+      0.024587245831646617,
+      0.11008046246623382
+    ]
+  },
+  "B0": {
+    "eer": 0.37166666666666665,
+    "mindcf": 0.9371666666666667,
+    "accuracy": 0.5133333333333333,
+    "fpr": 0.965
+  },
+  "M1": {
+    "eer": 0.435,
+    "mindcf": 1.0,
+    "accuracy": 0.5466666666666666,
+    "fpr": 0.8566666666666667
+  },
+  "delta_eer_m1_minus_b0": 0.06333333333333335
+}

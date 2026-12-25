@@ -1,0 +1,28 @@
+{
+  "variant": "M1",
+  "run_id": "m1-s7-e6",
+  "seed": 7,
+  "epoch": 6,
+  "sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+  "dev_eer": 0.025053304904051173,
+  "train_loss": 0.21847673794698919,
+  "training_examples": 8184,
+  "training_seconds": 225.55747869899983,
+  "clips_s": 36.28343448066876,
+  "elapsed_s": 246.27180509899995,
+  "peak_reserved_mib": 4886.0,
+  "parameters": 297866,
+  "settings": {
+    "variant": "M1",
+    "epochs": 6,
+    "batch": 12,
+    "accumulation": 2,
+    "seed": 7,
+    "manifests": {
+      "train": "cc69a34c2b1f2fb0514c4d15f9bb3999df1f68de62e805348f824ef35b63692e",
+      "select": "8622c3ce5241be278b883cf3d493754175cc9b82635223dca97fcf4d59bb738b",
+      "cal": "359440c2252fca924e0c3939962117028d8b6d7382b2c4c72b83fb8d6286a888"
+    },
+    "upstream": "a04c9863f63d44471dde8a6abcb3b082b07cd1d1"
+  }
+}

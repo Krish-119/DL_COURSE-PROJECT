@@ -1,0 +1,91 @@
+{
+  "n_trials": 128,
+  "n_bonafide": 64,
+  "n_spoof": 64,
+  "ai_prevalence": 0.5,
+  "calibration_available": false,
+  "calibration_reason": "not_provided",
+  "eer": 0.328125,
+  "eer_threshold_ai_margin": -1.7888553738594055,
+  "mindcf": 0.54375,
+  "mindcf_threshold_ai_margin": -0.6614018082618713,
+  "mindcf_cost_model": {
+    "pi_spoof": 0.05,
+    "c_miss": 1.0,
+    "c_fa": 10.0
+  },
+  "roc_auc": 0.780029296875,
+  "pr_auc": 0.8314386642007416,
+  "average_precision": 0.8325739232274725,
+  "actdcf": null,
+  "cllr": null,
+  "brier": null,
+  "nll": null,
+  "ece": null,
+  "reliability_bins": [],
+  "operating_threshold_source": "raw_argmax",
+  "binary": {
+    "threshold_ai_margin": 0.0,
+    "tp": 23,
+    "tn": 64,
+    "fp": 0,
+    "fn": 41,
+    "accuracy": 0.6796875,
+    "balanced_accuracy": 0.6796875,
+    "precision": 1.0,
+    "recall": 0.359375,
+    "specificity": 1.0,
+    "f1": 0.5287356321839081,
+    "fpr": 0.0,
+    "fnr": 0.640625,
+    "mcc": 0.4680252333449758,
+    "confusion_matrix_row_norm": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.640625,
+        0.359375
+      ]
+    ],
+    "macro_f1": 0.643066040944025,
+    "genuine_f1": 0.757396449704142,
+    "genuine_precision": 0.6095238095238096,
+    "genuine_recall": 1.0,
+    "spoof_f1": 0.5287356321839081
+  },
+  "archived_threshold_audit": {
+    "threshold_ai_margin": -1.1739541205975117,
+    "tp": 37,
+    "tn": 55,
+    "fp": 9,
+    "fn": 27,
+    "accuracy": 0.71875,
+    "balanced_accuracy": 0.71875,
+    "precision": 0.8043478260869565,
+    "recall": 0.578125,
+    "specificity": 0.859375,
+    "f1": 0.6727272727272727,
+    "fpr": 0.140625,
+    "fnr": 0.421875,
+    "mcc": 0.45590272631808526,
+    "confusion_matrix_row_norm": [
+      [
+        0.859375,
+        0.140625
+      ],
+      [
+        0.421875,
+        0.578125
+      ]
+    ]
+  },
+  "latency_ms": {
+    "p50": 380.5078189999733,
+    "p95": 517.1540945500055
+  },
+  "coverage": 1.0,
+  "multi_window_trials": 0,
+  "scores_sha256": "7ce9a727b645e8c182db16dd56837d05a57225cdab11831600410516accdb963"
+}

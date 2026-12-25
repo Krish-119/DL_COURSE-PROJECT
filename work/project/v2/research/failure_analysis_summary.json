@@ -1,0 +1,845 @@
+{
+  "schema_version": "v2.failure_analysis.1",
+  "source_status": "derived_strictly_from_saved_v1_artifacts",
+  "datasets": {
+    "in_the_wild_audit": {
+      "role": "historical_diagnostic_informed_v2_design",
+      "comparison": {
+        "dataset": "In-the-Wild (1200-trial audit)",
+        "trials": 1200,
+        "groups": 54,
+        "freeze_sha256": "7a74aa0d446246c234f53ba8c35bfe2238ca8a38e2588d65c0069c02c64a4b9c",
+        "paired_bootstrap": {
+          "unit": "cluster",
+          "n_groups": 54,
+          "n_boot": 2000,
+          "valid_replicates": 2000,
+          "skipped_single_class": 0,
+          "status": "ok",
+          "eer_a_ci95": [
+            0.3222976028519576,
+            0.4250496039565938
+          ],
+          "eer_b_ci95": [
+            0.3802885246418391,
+            0.502085774024183
+          ],
+          "delta_eer_b_minus_a_ci95": [
+            0.024587245831646617,
+            0.11008046246623382
+          ]
+        },
+        "B0": {
+          "eer": 0.37166666666666665,
+          "mindcf": 0.9371666666666667,
+          "accuracy": 0.5133333333333333,
+          "fpr": 0.965
+        },
+        "M1": {
+          "eer": 0.435,
+          "mindcf": 1.0,
+          "accuracy": 0.5466666666666666,
+          "fpr": 0.8566666666666667
+        },
+        "delta_eer_m1_minus_b0": 0.06333333333333335
+      },
+      "models": {
+        "B0": {
+          "eer": 0.37166666666666665,
+          "roc_auc": 0.6735944444444445,
+          "pr_auc": 0.6151303497081962,
+          "mindcf": 0.9371666666666667,
+          "actdcf": 1.7928333333333333,
+          "frozen_threshold_ai_margin": -1.2975676654072557,
+          "oracle_eer_threshold_ai_margin": 1.96630859375,
+          "threshold_shift_eer_minus_frozen": 3.263876,
+          "dev_cal_slope": 1.7805505641075228,
+          "dev_cal_intercept": -2.3103848386085706,
+          "dev_cal_ece": 0.01225227510448804,
+          "dev_cal_brier": 0.07295752763063608,
+          "frozen_binary": {
+            "threshold_ai_margin": -1.2975676654072557,
+            "tp": 595,
+            "tn": 21,
+            "fp": 579,
+            "fn": 5,
+            "accuracy": 0.5133333333333333,
+            "balanced_accuracy": 0.5133333333333333,
+            "precision": 0.5068143100511073,
+            "recall": 0.9916666666666667,
+            "specificity": 0.035,
+            "f1": 0.6708004509582863,
+            "fpr": 0.965,
+            "fnr": 0.008333333333333333,
+            "mcc": 0.09157970921456565,
+            "confusion_matrix_row_norm": [
+              [
+                0.035,
+                0.965
+              ],
+              [
+                0.008333333333333333,
+                0.9916666666666667
+              ]
+            ]
+          },
+          "oracle_eer_binary_from_csv": {
+            "available": true,
+            "threshold_ai_margin": 1.966309,
+            "tp": 377,
+            "tn": 377,
+            "fp": 223,
+            "fn": 223,
+            "accuracy": 0.628333,
+            "fpr_human_as_ai": 0.371667,
+            "fnr_ai_as_human": 0.371667
+          },
+          "score_distributions": {
+            "present": true,
+            "path": "C:\\Users\\ariha\\Documents\\ChatGPT\\dl\\output\\benchmarks\\in-the-wild\\test_scores\\B0-scores.csv",
+            "columns": [
+              "trial_id",
+              "label",
+              "group_id",
+              "speaker",
+              "generator",
+              "split",
+              "logit_spoof",
+              "logit_bona_fide",
+              "ai_margin",
+              "batch_amortized_model_ms"
+            ],
+            "n_rows": 1200,
+            "n_groups_in_csv": 54,
+            "bonafide_ai_margin": {
+              "count": 600,
+              "mean": 1.544485,
+              "std": 1.6286,
+              "min": -3.166016,
+              "p05": -1.082861,
+              "p25": 0.550659,
+              "median": 1.535767,
+              "p75": 2.473389,
+              "p95": 4.340723,
+              "max": 7.990234
+            },
+            "spoof_ai_margin": {
+              "count": 600,
+              "mean": 2.380625,
+              "std": 1.28424,
+              "min": -2.37207,
+              "p05": 0.399203,
+              "p25": 1.527222,
+              "median": 2.333008,
+              "p75": 3.209229,
+              "p95": 4.520947,
+              "max": 6.521484
+            }
+          },
+          "calibration_reliability": {
+            "n_bins": 10,
+            "ece": 0.46071398435898214,
+            "brier": 0.4532648946205175,
+            "cllr": 3.7357600375425095,
+            "nll": 2.5894315372714845,
+            "mean_signed_gap_p_minus_emp": 0.460714,
+            "max_abs_gap": 0.640695,
+            "max_overconfidence_gap": 0.640695,
+            "max_underconfidence_gap": 0.316419,
+            "direction": "overconfident_ai"
+          }
+        },
+        "M1": {
+          "eer": 0.435,
+          "roc_auc": 0.6043652777777778,
+          "pr_auc": 0.5551874434376118,
+          "mindcf": 1.0,
+          "actdcf": 1.5454999999999999,
+          "frozen_threshold_ai_margin": -1.1739541205975117,
+          "oracle_eer_threshold_ai_margin": 1.408203125,
+          "threshold_shift_eer_minus_frozen": 2.582157,
+          "dev_cal_slope": 1.341616486029482,
+          "dev_cal_intercept": -1.5749962020358643,
+          "dev_cal_ece": 0.01913072491350692,
+          "dev_cal_brier": 0.07629892938958499,
+          "frozen_binary": {
+            "threshold_ai_margin": -1.1739541205975117,
+            "tp": 570,
+            "tn": 86,
+            "fp": 514,
+            "fn": 30,
+            "accuracy": 0.5466666666666666,
+            "balanced_accuracy": 0.5466666666666666,
+            "precision": 0.525830258302583,
+            "recall": 0.95,
+            "specificity": 0.14333333333333334,
+            "f1": 0.6769596199524941,
+            "fpr": 0.8566666666666667,
+            "fnr": 0.05,
+            "mcc": 0.1579226384671463,
+            "confusion_matrix_row_norm": [
+              [
+                0.14333333333333334,
+                0.8566666666666667
+              ],
+              [
+                0.05,
+                0.95
+              ]
+            ]
+          },
+          "oracle_eer_binary_from_csv": {
+            "available": true,
+            "threshold_ai_margin": 1.408203,
+            "tp": 339,
+            "tn": 339,
+            "fp": 261,
+            "fn": 261,
+            "accuracy": 0.565,
+            "fpr_human_as_ai": 0.435,
+            "fnr_ai_as_human": 0.435
+          },
+          "score_distributions": {
+            "present": true,
+            "path": "C:\\Users\\ariha\\Documents\\ChatGPT\\dl\\output\\benchmarks\\in-the-wild\\test_scores\\M1-scores.csv",
+            "columns": [
+              "trial_id",
+              "label",
+              "group_id",
+              "speaker",
+              "generator",
+              "split",
+              "logit_spoof",
+              "logit_bona_fide",
+              "ai_margin",
+              "batch_amortized_model_ms"
+            ],
+            "n_rows": 1200,
+            "n_groups_in_csv": 54,
+            "bonafide_ai_margin": {
+              "count": 600,
+              "mean": 1.100713,
+              "std": 2.18445,
+              "min": -3.595703,
+              "p05": -2.150757,
+              "p25": -0.477661,
+              "median": 1.060913,
+              "p75": 2.442627,
+              "p95": 4.934375,
+              "max": 7.537109
+            },
+            "spoof_ai_margin": {
+              "count": 600,
+              "mean": 1.806476,
+              "std": 1.83601,
+              "min": -3.464844,
+              "p05": -1.085706,
+              "p25": 0.587585,
+              "median": 1.666504,
+              "p75": 3.039062,
+              "p95": 4.872656,
+              "max": 7.058594
+            }
+          },
+          "calibration_reliability": {
+            "n_bins": 10,
+            "ece": 0.3599284928588429,
+            "brier": 0.3794100385421825,
+            "cllr": 2.5223597140396143,
+            "nll": 1.7483665241445396,
+            "mean_signed_gap_p_minus_emp": 0.359928,
+            "max_abs_gap": 0.463158,
+            "max_overconfidence_gap": 0.463158,
+            "max_underconfidence_gap": 0.031392,
+            "direction": "overconfident_ai"
+          }
+        }
+      }
+    },
+    "asvspoof2019_la_eval": {
+      "role": "historical_in_domain_benchmark",
+      "comparison": {
+        "dataset": "ASVspoof 2019 LA Eval",
+        "trials": 71237,
+        "groups": 67,
+        "freeze_sha256": "6dd4215c7742ad99c8d25d4d60e6a1f73beab48513af21579015ba2415064fed",
+        "paired_bootstrap": {
+          "unit": "cluster",
+          "n_groups": 67,
+          "n_boot": 2000,
+          "valid_replicates": 2000,
+          "skipped_single_class": 0,
+          "status": "ok",
+          "eer_a_ci95": [
+            0.08656462506279987,
+            0.10280631717488209
+          ],
+          "eer_b_ci95": [
+            0.059111465389077265,
+            0.07565876326292527
+          ],
+          "delta_eer_b_minus_a_ci95": [
+            -0.03202043289719313,
+            -0.02145268268253688
+          ]
+        },
+        "B0": {
+          "eer": 0.09438301021996048,
+          "mindcf": 0.22948312480708025,
+          "accuracy": 0.8953633645437062,
+          "fpr": 0.07573079537729435
+        },
+        "M1": {
+          "eer": 0.0674134963446264,
+          "mindcf": 0.17484203486922725,
+          "accuracy": 0.8989991156281146,
+          "fpr": 0.03535010197144799
+        },
+        "delta_eer_m1_minus_b0": -0.026969513875334084
+      },
+      "models": {
+        "B0": {
+          "official_2019_eer_bona_logit": 0.09802651732265286,
+          "official_2019_min_tDCF": 0.25289029748611697,
+          "eer_ai_margin": 0.09438301021996048,
+          "roc_auc": 0.965157773793971,
+          "pr_auc": 0.9956430027439275,
+          "mindcf": 0.22948312480708025,
+          "actdcf": 0.23032936810691346,
+          "frozen_threshold_ai_margin": -1.2975676654072557,
+          "oracle_eer_threshold_ai_margin": -1.46142578125,
+          "threshold_shift_eer_minus_frozen": -0.163858,
+          "dev_cal_slope": 1.7805505641075228,
+          "dev_cal_intercept": -2.3103848386085706,
+          "frozen_binary": {
+            "threshold_ai_margin": -1.2975676654072557,
+            "tp": 56985,
+            "tn": 6798,
+            "fp": 557,
+            "fn": 6897,
+            "accuracy": 0.8953633645437062,
+            "balanced_accuracy": 0.908152259867472,
+            "precision": 0.9903201140036842,
+            "recall": 0.8920353151122382,
+            "specificity": 0.9242692046227057,
+            "f1": 0.9386118065621294,
+            "fpr": 0.07573079537729435,
+            "fnr": 0.10796468488776181,
+            "mcc": 0.6303174017223847,
+            "confusion_matrix_row_norm": [
+              [
+                0.9242692046227057,
+                0.07573079537729435
+              ],
+              [
+                0.10796468488776181,
+                0.8920353151122382
+              ]
+            ]
+          },
+          "oracle_eer_binary_from_csv": {
+            "available": true,
+            "threshold_ai_margin": -1.461426,
+            "tp": 57854,
+            "tn": 6660,
+            "fp": 695,
+            "fn": 6028,
+            "accuracy": 0.905625,
+            "fpr_human_as_ai": 0.094494,
+            "fnr_ai_as_human": 0.094361
+          },
+          "score_distributions": {
+            "present": true,
+            "path": "C:\\Users\\ariha\\Documents\\ChatGPT\\dl\\output\\benchmarks\\official-asvspoof2019\\official-scores\\B0-scores.csv",
+            "columns": [
+              "trial_id",
+              "label",
+              "group_id",
+              "speaker",
+              "generator",
+              "split",
+              "logit_spoof",
+              "logit_bona_fide",
+              "ai_margin",
+              "batch_amortized_model_ms"
+            ],
+            "n_rows": 71237,
+            "n_groups_in_csv": 67,
+            "bonafide_ai_margin": {
+              "count": 7355,
+              "mean": -2.547307,
+              "std": 0.929564,
+              "min": -4.285156,
+              "p05": -3.595703,
+              "p25": -3.136719,
+              "median": -2.727539,
+              "p75": -2.186279,
+              "p95": -0.95166,
+              "max": 9.392578
+            },
+            "spoof_ai_margin": {
+              "count": 63882,
+              "mean": 2.36634,
+              "std": 2.617065,
+              "min": -3.873047,
+              "p05": -2.039038,
+              "p25": 0.34012,
+              "median": 2.609375,
+              "p75": 4.288818,
+              "p95": 6.458984,
+              "max": 11.714844
+            }
+          },
+          "calibration_reliability": {
+            "n_bins": 10,
+            "ece": 0.08814658652576593,
+            "brier": 0.07243633173273631,
+            "cllr": 0.35400253824647043,
+            "nll": 0.22242089023827327,
+            "mean_signed_gap_p_minus_emp": -0.087501,
+            "max_abs_gap": 0.448285,
+            "max_overconfidence_gap": 0.002396,
+            "max_underconfidence_gap": -0.448285,
+            "direction": "underconfident_ai"
+          },
+          "spoof_generator_slices": {
+            "A07": {
+              "spoof_trials": 4914,
+              "fnr": 0.00407000407000407
+            },
+            "A08": {
+              "spoof_trials": 4914,
+              "fnr": 0.013227513227513227
+            },
+            "A09": {
+              "spoof_trials": 4914,
+              "fnr": 0.0
+            },
+            "A10": {
+              "spoof_trials": 4914,
+              "fnr": 0.008343508343508343
+            },
+            "A11": {
+              "spoof_trials": 4914,
+              "fnr": 0.0006105006105006105
+            },
+            "A12": {
+              "spoof_trials": 4914,
+              "fnr": 0.045787545787545784
+            },
+            "A13": {
+              "spoof_trials": 4914,
+              "fnr": 0.0
+            },
+            "A14": {
+              "spoof_trials": 4914,
+              "fnr": 0.006919006919006919
+            },
+            "A15": {
+              "spoof_trials": 4914,
+              "fnr": 0.013024013024013023
+            },
+            "A16": {
+              "spoof_trials": 4914,
+              "fnr": 0.1558811558811559
+            },
+            "A17": {
+              "spoof_trials": 4914,
+              "fnr": 0.5645095645095645
+            },
+            "A18": {
+              "spoof_trials": 4914,
+              "fnr": 0.32132682132682133
+            },
+            "A19": {
+              "spoof_trials": 4914,
+              "fnr": 0.2698412698412698
+            }
+          }
+        },
+        "M1": {
+          "official_2019_eer_bona_logit": 0.06702953403784864,
+          "official_2019_min_tDCF": 0.18577576661347164,
+          "eer_ai_margin": 0.0674134963446264,
+          "roc_auc": 0.9806048269103228,
+          "pr_auc": 0.9974962399540523,
+          "mindcf": 0.17484203486922725,
+          "actdcf": 0.18735211724387063,
+          "frozen_threshold_ai_margin": -1.1739541205975117,
+          "oracle_eer_threshold_ai_margin": -1.83349609375,
+          "threshold_shift_eer_minus_frozen": -0.659542,
+          "dev_cal_slope": 1.341616486029482,
+          "dev_cal_intercept": -1.5749962020358643,
+          "frozen_binary": {
+            "threshold_ai_margin": -1.1739541205975117,
+            "tp": 56947,
+            "tn": 7095,
+            "fp": 260,
+            "fn": 6935,
+            "accuracy": 0.8989991156281146,
+            "balanced_accuracy": 0.9280451831960487,
+            "precision": 0.9954551016483997,
+            "recall": 0.8914404683635453,
+            "specificity": 0.964649898028552,
+            "f1": 0.9405808950441411,
+            "fpr": 0.03535010197144799,
+            "fnr": 0.10855953163645471,
+            "mcc": 0.6550082626407275,
+            "confusion_matrix_row_norm": [
+              [
+                0.964649898028552,
+                0.03535010197144799
+              ],
+              [
+                0.10855953163645471,
+                0.8914404683635453
+              ]
+            ]
+          },
+          "oracle_eer_binary_from_csv": {
+            "available": true,
+            "threshold_ai_margin": -1.833496,
+            "tp": 59580,
+            "tn": 6859,
+            "fp": 496,
+            "fn": 4302,
+            "accuracy": 0.932647,
+            "fpr_human_as_ai": 0.067437,
+            "fnr_ai_as_human": 0.067343
+          },
+          "score_distributions": {
+            "present": true,
+            "path": "C:\\Users\\ariha\\Documents\\ChatGPT\\dl\\output\\benchmarks\\official-asvspoof2019\\official-scores\\M1-scores.csv",
+            "columns": [
+              "trial_id",
+              "label",
+              "group_id",
+              "speaker",
+              "generator",
+              "split",
+              "logit_spoof",
+              "logit_bona_fide",
+              "ai_margin",
+              "batch_amortized_model_ms"
+            ],
+            "n_rows": 71237,
+            "n_groups_in_csv": 67,
+            "bonafide_ai_margin": {
+              "count": 7355,
+              "mean": -3.547514,
+              "std": 1.112049,
+              "min": -5.677734,
+              "p05": -4.852148,
+              "p25": -4.305664,
+              "median": -3.769531,
+              "p75": -3.043457,
+              "p95": -1.514453,
+              "max": 10.140625
+            },
+            "spoof_ai_margin": {
+              "count": 63882,
+              "mean": 2.265478,
+              "std": 2.566673,
+              "min": -5.205078,
+              "p05": -2.175293,
+              "p25": 0.498123,
+              "median": 2.420898,
+              "p75": 3.974609,
+              "p95": 6.478516,
+              "max": 11.003906
+            }
+          },
+          "calibration_reliability": {
+            "n_bins": 10,
+            "ece": 0.10524274833136074,
+            "brier": 0.0714443572605674,
+            "cllr": 0.2652052620087854,
+            "nll": 0.22455026329562316,
+            "mean_signed_gap_p_minus_emp": -0.105221,
+            "max_abs_gap": 0.540648,
+            "max_overconfidence_gap": 8.7e-05,
+            "max_underconfidence_gap": -0.540648,
+            "direction": "underconfident_ai"
+          },
+          "spoof_generator_slices": {
+            "A07": {
+              "spoof_trials": 4914,
+              "fnr": 0.005291005291005291
+            },
+            "A08": {
+              "spoof_trials": 4914,
+              "fnr": 0.03133903133903134
+            },
+            "A09": {
+              "spoof_trials": 4914,
+              "fnr": 0.0
+            },
+            "A10": {
+              "spoof_trials": 4914,
+              "fnr": 0.012006512006512007
+            },
+            "A11": {
+              "spoof_trials": 4914,
+              "fnr": 0.0006105006105006105
+            },
+            "A12": {
+              "spoof_trials": 4914,
+              "fnr": 0.10968660968660969
+            },
+            "A13": {
+              "spoof_trials": 4914,
+              "fnr": 0.000407000407000407
+            },
+            "A14": {
+              "spoof_trials": 4914,
+              "fnr": 0.023809523809523808
+            },
+            "A15": {
+              "spoof_trials": 4914,
+              "fnr": 0.03866503866503866
+            },
+            "A16": {
+              "spoof_trials": 4914,
+              "fnr": 0.1862026862026862
+            },
+            "A17": {
+              "spoof_trials": 4914,
+              "fnr": 0.40374440374440373
+            },
+            "A18": {
+              "spoof_trials": 4914,
+              "fnr": 0.41514041514041516
+            },
+            "A19": {
+              "spoof_trials": 4914,
+              "fnr": 0.18437118437118438
+            }
+          }
+        }
+      }
+    }
+  },
+  "asvspoof2019_generator_comparison": [
+    {
+      "generator": "A07",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.00407,
+      "m1_fnr": 0.005291,
+      "delta_fnr_m1_minus_b0": 0.001221
+    },
+    {
+      "generator": "A08",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.013228,
+      "m1_fnr": 0.031339,
+      "delta_fnr_m1_minus_b0": 0.018112
+    },
+    {
+      "generator": "A09",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.0,
+      "m1_fnr": 0.0,
+      "delta_fnr_m1_minus_b0": 0.0
+    },
+    {
+      "generator": "A10",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.008344,
+      "m1_fnr": 0.012007,
+      "delta_fnr_m1_minus_b0": 0.003663
+    },
+    {
+      "generator": "A11",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.000611,
+      "m1_fnr": 0.000611,
+      "delta_fnr_m1_minus_b0": 0.0
+    },
+    {
+      "generator": "A12",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.045788,
+      "m1_fnr": 0.109687,
+      "delta_fnr_m1_minus_b0": 0.063899
+    },
+    {
+      "generator": "A13",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.0,
+      "m1_fnr": 0.000407,
+      "delta_fnr_m1_minus_b0": 0.000407
+    },
+    {
+      "generator": "A14",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.006919,
+      "m1_fnr": 0.02381,
+      "delta_fnr_m1_minus_b0": 0.016891
+    },
+    {
+      "generator": "A15",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.013024,
+      "m1_fnr": 0.038665,
+      "delta_fnr_m1_minus_b0": 0.025641
+    },
+    {
+      "generator": "A16",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.155881,
+      "m1_fnr": 0.186203,
+      "delta_fnr_m1_minus_b0": 0.030322
+    },
+    {
+      "generator": "A17",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.56451,
+      "m1_fnr": 0.403744,
+      "delta_fnr_m1_minus_b0": -0.160765
+    },
+    {
+      "generator": "A18",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.321327,
+      "m1_fnr": 0.41514,
+      "delta_fnr_m1_minus_b0": 0.093814
+    },
+    {
+      "generator": "A19",
+      "spoof_trials": 4914,
+      "b0_fnr": 0.269841,
+      "m1_fnr": 0.184371,
+      "delta_fnr_m1_minus_b0": -0.08547
+    }
+  ],
+  "training_epochs": {
+    "B0": [
+      {
+        "epoch": 1,
+        "dev_eer": 0.2260127931769723,
+        "train_loss": 0.7540948567306988,
+        "clips_s": 34.36171228285035,
+        "elapsed_s": 275.64948889200014,
+        "peak_reserved_mib": 4930.0,
+        "sha256": "98cc8f938fba6d0a4e9f90ba8e01b53f038964209f88c4bc3fb0394c75e41ace"
+      },
+      {
+        "epoch": 2,
+        "dev_eer": 0.15697674418604646,
+        "train_loss": 0.5702302808373091,
+        "clips_s": 33.78285679658743,
+        "elapsed_s": 265.06466375700006,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "b9345641e183311583f7bfae77efcfa103aa505b88cdb9d3d745ecac687f5f46"
+      },
+      {
+        "epoch": 3,
+        "dev_eer": 0.10874200426439233,
+        "train_loss": 0.46831635055618603,
+        "clips_s": 33.736946087718366,
+        "elapsed_s": 265.4089980179999,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "dd0dc6e1fed4b9c17a46cf8aaf69c231e89f4cff6b4772ffc4f5a8a043903103"
+      },
+      {
+        "epoch": 4,
+        "dev_eer": 0.08688699360341151,
+        "train_loss": 0.3653615752987898,
+        "clips_s": 33.822562723354494,
+        "elapsed_s": 264.67025912500003,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "fba4bd25e9ea441d233c0b9e12064fb5702b735c501c5dedb4f316aa27d328cb"
+      },
+      {
+        "epoch": 5,
+        "dev_eer": 0.06395348837209303,
+        "train_loss": 0.32123845727311595,
+        "clips_s": 33.97492186746963,
+        "elapsed_s": 263.59016809900004,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "570efe2abb7c672c928ff3dbe7e15f72b5a326e6f75a1097393f5c5479313ec1"
+      },
+      {
+        "epoch": 6,
+        "dev_eer": 0.06769722814498934,
+        "train_loss": 0.29174388748479785,
+        "clips_s": 33.84435142882671,
+        "elapsed_s": 264.587828274,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "2cc55419d8b68b27b82272c0cf2ec0a071d273935b96c03301c2d009d1104121"
+      }
+    ],
+    "M1": [
+      {
+        "epoch": 1,
+        "dev_eer": 0.21588486140724947,
+        "train_loss": 0.7244398491705475,
+        "clips_s": 35.274342941983754,
+        "elapsed_s": 254.105238805,
+        "peak_reserved_mib": 4928.0,
+        "sha256": "8308aa5b5314b1b5f64377a471cec6adba4079c0527c4a0201cdf7f427ab3756"
+      },
+      {
+        "epoch": 2,
+        "dev_eer": 0.13372093023255816,
+        "train_loss": 0.5194161130744824,
+        "clips_s": 36.36681355241915,
+        "elapsed_s": 245.59707013399998,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "56515506197b39dddd72a7e2bff737c9700ca5a83d3816c62eb64a827f8f5ee8"
+      },
+      {
+        "epoch": 3,
+        "dev_eer": 0.06976744186046513,
+        "train_loss": 0.37067601478923373,
+        "clips_s": 36.29985571344534,
+        "elapsed_s": 246.2455354440001,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "bd489e55473b7a2f885fc2e31617b5527438d4f7e0a4b3d423e84d08a9e4615d"
+      },
+      {
+        "epoch": 4,
+        "dev_eer": 0.037846481876332626,
+        "train_loss": 0.2948934659749811,
+        "clips_s": 36.36173987513483,
+        "elapsed_s": 245.77004188,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "14c44a091aaf2762901bdae74bb15c228533b53b5ae82bbc9f727e2d5a4e0b2b"
+      },
+      {
+        "epoch": 5,
+        "dev_eer": 0.029069767441860517,
+        "train_loss": 0.2475078694060053,
+        "clips_s": 36.372336215642136,
+        "elapsed_s": 245.62223260199994,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "2170ebf450b77a3c4e4c8789d450258af3e94b73595513299461f26a94dd5344"
+      },
+      {
+        "epoch": 6,
+        "dev_eer": 0.025053304904051173,
+        "train_loss": 0.21847673794698919,
+        "clips_s": 36.28343448066876,
+        "elapsed_s": 246.27180509899995,
+        "peak_reserved_mib": 4886.0,
+        "sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405"
+      }
+    ]
+  },
+  "evidence_vs_hypotheses": {
+    "measured_facts": [
+      "M1 improves ASVspoof 2019 LA Eval EER over B0 (6.70% vs 9.80% official bona-logit; -2.70 pp AI-margin, 95% CI [-3.20, -2.15]).",
+      "M1 degrades In-the-Wild 1,200-trial EER vs B0 (43.50% vs 37.17%; +6.33 pp, 95% CI [+2.46, +11.01]).",
+      "Threshold shift on In-the-Wild is massive: frozen calibrated_llr_0 AI-margin thresholds (-1.298 B0, -1.174 M1) lie far below oracle EER thresholds (+1.966 B0, +1.408 M1), driving 96.50% (B0) and 85.67% (M1) human FPR.",
+      "Calibration transfer fails severely out-of-domain: ECE rises from 0.0123 (B0) / 0.0191 (M1) on ASVspoof dev-cal to 0.4607 / 0.3599 on In-the-Wild.",
+      "Generator-level heterogeneity on ASVspoof 2019 LA is large: A17/A18/A19/A16 dominate misses, and M1 is worse than B0 on A12, A16, and A18 while better on A17 and A19.",
+      "Both runs used a single training seed (seed=7), 6 epochs, and 8,192 train clips/epoch from ASVspoof 2019 LA only."
+    ],
+    "untested_hypotheses": [
+      "Fixed 0.5/0.5 branch readout averaging (M1) may over-commit to in-domain cues compared to max-fusion (B0) or learned gating (M2).",
+      "Limited ASVspoof 2019 LA acoustic/codec diversity causes real-world speech to shift toward the spoof side of the AI margin.",
+      "Single 4.0375 s cropping may miss artifacts or react differently to natural pauses/noise in In-the-Wild recordings.",
+      "Single-seed variance could explain part of the B0 vs M1 gap; multi-seed replication is required before claiming a robust architectural effect."
+    ]
+  }
+}

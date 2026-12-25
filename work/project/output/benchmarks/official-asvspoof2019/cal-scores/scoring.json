@@ -1,0 +1,21 @@
+{
+  "split": "cal",
+  "manifest_sha256": "359440c2252fca924e0c3939962117028d8b6d7382b2c4c72b83fb8d6286a888",
+  "trial_count": 5235,
+  "elapsed_seconds": 170.256331942,
+  "batch": 12,
+  "devices": [
+    "cuda:0",
+    "cuda:1"
+  ],
+  "models": {
+    "B0": {
+      "sha256": "570efe2abb7c672c928ff3dbe7e15f72b5a326e6f75a1097393f5c5479313ec1",
+      "scores_sha256": "dbe6d13108e4e849ad645211d53019812e5ca33bbb268ad8421b3724e984b7e6"
+    },
+    "M1": {
+      "sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+      "scores_sha256": "44f789a7cc457d6bc2801c4a27acf9c0927acc6fe2318cad1207bcceac7cc39a"
+    }
+  }
+}

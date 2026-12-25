@@ -1,0 +1,174 @@
+{
+  "n_trials": 71237,
+  "n_bonafide": 7355,
+  "n_spoof": 63882,
+  "ai_prevalence": 0.8967530917921867,
+  "calibration_available": true,
+  "calibration_reason": "grouped out-of-fold calibration passed",
+  "eer": 0.0674134963446264,
+  "eer_threshold_ai_margin": -1.83349609375,
+  "mindcf": 0.17484203486922725,
+  "mindcf_threshold_ai_margin": -1.365234375,
+  "mindcf_cost_model": {
+    "pi_spoof": 0.05,
+    "c_miss": 1.0,
+    "c_fa": 10.0
+  },
+  "roc_auc": 0.9806048269103228,
+  "pr_auc": 0.9974962399540523,
+  "average_precision": 0.9974964290699756,
+  "actdcf": 0.18735211724387063,
+  "actdcf_bayes_llr_threshold": -0.6418538861723948,
+  "cllr": 0.2652052620087854,
+  "brier": 0.0714443572605674,
+  "nll": 0.22455026329562316,
+  "ece": 0.10524274833136074,
+  "reliability_bins": [
+    {
+      "bin": 0,
+      "count": 7124,
+      "mean_p_ai": 0.033355217669752815,
+      "empirical_ai_freq": 0.18641212801796744
+    },
+    {
+      "bin": 1,
+      "count": 7124,
+      "mean_p_ai": 0.27518535019469,
+      "empirical_ai_freq": 0.8158338012352611
+    },
+    {
+      "bin": 2,
+      "count": 7124,
+      "mean_p_ai": 0.7197943665360526,
+      "empirical_ai_freq": 0.977400336889388
+    },
+    {
+      "bin": 3,
+      "count": 7124,
+      "mean_p_ai": 0.9238049185617748,
+      "empirical_ai_freq": 0.992841100505334
+    },
+    {
+      "bin": 4,
+      "count": 7124,
+      "mean_p_ai": 0.9768944902925875,
+      "empirical_ai_freq": 0.9981751824817519
+    },
+    {
+      "bin": 5,
+      "count": 7124,
+      "mean_p_ai": 0.9915937722867438,
+      "empirical_ai_freq": 0.9976137001684446
+    },
+    {
+      "bin": 6,
+      "count": 7124,
+      "mean_p_ai": 0.9965554636219242,
+      "empirical_ai_freq": 1.0
+    },
+    {
+      "bin": 7,
+      "count": 7123,
+      "mean_p_ai": 0.9986353937606998,
+      "empirical_ai_freq": 0.9995788291450232
+    },
+    {
+      "bin": 8,
+      "count": 7123,
+      "mean_p_ai": 0.9995996919357509,
+      "empirical_ai_freq": 0.9998596097150078
+    },
+    {
+      "bin": 9,
+      "count": 7123,
+      "mean_p_ai": 0.9999469319469215,
+      "empirical_ai_freq": 0.9998596097150078
+    }
+  ],
+  "operating_threshold_source": "calibrated_llr_0",
+  "binary": {
+    "threshold_ai_margin": -1.1739541205975117,
+    "tp": 56947,
+    "tn": 7095,
+    "fp": 260,
+    "fn": 6935,
+    "accuracy": 0.8989991156281146,
+    "balanced_accuracy": 0.9280451831960487,
+    "precision": 0.9954551016483997,
+    "recall": 0.8914404683635453,
+    "specificity": 0.964649898028552,
+    "f1": 0.9405808950441411,
+    "fpr": 0.03535010197144799,
+    "fnr": 0.10855953163645471,
+    "mcc": 0.6550082626407275,
+    "confusion_matrix_row_norm": [
+      [
+        0.964649898028552,
+        0.03535010197144799
+      ],
+      [
+        0.10855953163645471,
+        0.8914404683635453
+      ]
+    ]
+  },
+  "dataset": "ASVspoof 2019 LA Eval",
+  "model": "M1",
+  "weights_sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+  "official_2019_eer_bona_logit": 0.06702953403784864,
+  "official_2019_min_tDCF": 0.18577576661347164,
+  "spoof_generator_slices": {
+    "A07": {
+      "spoof_trials": 4914,
+      "fnr": 0.005291005291005291
+    },
+    "A08": {
+      "spoof_trials": 4914,
+      "fnr": 0.03133903133903134
+    },
+    "A09": {
+      "spoof_trials": 4914,
+      "fnr": 0.0
+    },
+    "A10": {
+      "spoof_trials": 4914,
+      "fnr": 0.012006512006512007
+    },
+    "A11": {
+      "spoof_trials": 4914,
+      "fnr": 0.0006105006105006105
+    },
+    "A12": {
+      "spoof_trials": 4914,
+      "fnr": 0.10968660968660969
+    },
+    "A13": {
+      "spoof_trials": 4914,
+      "fnr": 0.000407000407000407
+    },
+    "A14": {
+      "spoof_trials": 4914,
+      "fnr": 0.023809523809523808
+    },
+    "A15": {
+      "spoof_trials": 4914,
+      "fnr": 0.03866503866503866
+    },
+    "A16": {
+      "spoof_trials": 4914,
+      "fnr": 0.1862026862026862
+    },
+    "A17": {
+      "spoof_trials": 4914,
+      "fnr": 0.40374440374440373
+    },
+    "A18": {
+      "spoof_trials": 4914,
+      "fnr": 0.41514041514041516
+    },
+    "A19": {
+      "spoof_trials": 4914,
+      "fnr": 0.18437118437118438
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://www.kaggle.com/code/krishjanagekar/notebook3617d68ce8?scriptVersionId=385226564",
+  "script_version_id": 385226564,
+  "operation": "Private Save & Run All commit for clean M1 and G.711 codec M1, six epochs each",
+  "accelerator": "GPU T4 x2 allocation, one Tesla T4 used by the trainer",
+  "training_mount": "/kaggle/input/datasets/awsaf49/asvpoof-2019-dataset/LA/LA",
+  "expected_export": "M1-Clean-vs-Codec-Results.zip",
+  "local_held_out_manifest": "asv5-matched-trials.csv",
+  "local_held_out_audio": "asv5-matched-audio",
+  "local_finish_script": "finish_codec.sh"
+}

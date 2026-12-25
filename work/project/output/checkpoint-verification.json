@@ -1,0 +1,30 @@
+{
+  "B0": {
+    "variant": "B0",
+    "sha256": "570efe2abb7c672c928ff3dbe7e15f72b5a326e6f75a1097393f5c5479313ec1",
+    "parameters": 297866,
+    "weight_bytes": 1267445,
+    "model_only_ms_p50": 197.4745500010613,
+    "model_only_ms_p95": 232.87313000109856,
+    "iterations": 30,
+    "consistent_cpu_reload": true,
+    "selected_epoch": 5,
+    "verified_epoch_count": 6,
+    "resume_state_restored": true,
+    "resumed_training_executed": false
+  },
+  "M1": {
+    "variant": "M1",
+    "sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+    "parameters": 297866,
+    "weight_bytes": 1267445,
+    "model_only_ms_p50": 197.4052000005031,
+    "model_only_ms_p95": 235.18605999852298,
+    "iterations": 30,
+    "consistent_cpu_reload": true,
+    "selected_epoch": 6,
+    "verified_epoch_count": 6,
+    "resume_state_restored": true,
+    "resumed_training_executed": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "variant": "M1",
+  "arm": "codec",
+  "seed": 7,
+  "epochs": 6,
+  "batch": 12,
+  "accumulation": 2,
+  "transform": "16k-8k-G711-mulaw-16k",
+  "train_transform_probability": 0.5,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "cosine_eta_min": 5e-06,
+  "class_weights": [
+    0.1,
+    0.9
+  ],
+  "workers": 4,
+  "manifests": {
+    "train": "cc69a34c2b1f2fb0514c4d15f9bb3999df1f68de62e805348f824ef35b63692e",
+    "select": "8622c3ce5241be278b883cf3d493754175cc9b82635223dca97fcf4d59bb738b",
+    "cal": "359440c2252fca924e0c3939962117028d8b6d7382b2c4c72b83fb8d6286a888"
+  },
+  "code": {
+    "detector/model.py": "190582bc576161fcb2984f34af137b8d816181fdb12521353018651e226a7763",
+    "detector/upstream/AASIST.py": "9e0d3e80937dd0577beea7883098465a479da23a198ebc0d712abcc59b0bec50",
+    "detector/upstream/AASIST.conf": "c25023331685027cce90e1b9a0d2df10aa04b2a27d9b27d5afa36e6815b0fe76",
+    "tools/kaggle_train.py": "48326142f71d45df6e2fcf11cc6f9baac91454b6e95c1c77cfe51826150f04eb",
+    "v3/training/codec.py": "e8ac4ca0d4bb2dde4fa91e769253ea6ddd6eab18fc5ab1ce1b294d12796c65f3",
+    "v3/training/run.py": "2741261c8f5164ea72021b5ac7ebefb22c856d5a0e7e1fde9ae692b27f330c3c",
+    "tools/benchmark.py": "03b7f341b40c60f2efac803d14c95ea8bf9ec23a87366ae3bcc603eb876f2c3b",
+    "detector/evaluate.py": "d15e5d3ba543ef2253bbbcf09d73509d445c34c0c319a3c9375e54f70d818370"
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "soundfile": "0.14.0",
+    "libsndfile": "1.2.2",
+    "cuda": "13.0",
+    "device": "Tesla T4"
+  }
+}

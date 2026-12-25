@@ -1,0 +1,15 @@
+[
+  {
+    "archive": "Audio-Deepfake-Detection-V2.zip",
+    "files": 57,
+    "bytes": 3151546,
+    "sha256": "f5b6848040ff3ca76e05ef398fdebcf39b2c7c3dbd0699c4fd1bf1397dfc1524",
+    "extracted_smoke": "passed"
+  },
+  {
+    "archive": "Antigravity-Handoff-V2.zip",
+    "files": 125,
+    "bytes": 4262936,
+    "sha256": "a72e35c431dbc9b511e6307e59fc2952c58d801529e577f1351eac5b3aa36667"
+  }
+]

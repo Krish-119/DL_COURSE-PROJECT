@@ -1,0 +1,34 @@
+{
+  "status": "queued in pinned Kaggle viewer; weights and evaluation pending",
+  "kaggle_version": "385020012",
+  "url": "https://www.kaggle.com/code/arihantnarayanankar/audio-deepfake-detection-m2-gate-scratch?scriptVersionId=385020012",
+  "committed_local_time": "2026-12-19T17:48:00+05:30",
+  "seed": 7,
+  "epochs_planned": 6,
+  "microbatch": 12,
+  "gradient_accumulation": 2,
+  "train_limit": 8192,
+  "selection_limit": 2048,
+  "training_dataset": "awsaf49/asvpoof-2019-dataset",
+  "output": "/kaggle/working/m2-gate-s7-e6",
+  "local_checkpoint": null,
+  "candidate_parameters": 298187,
+  "kaggle_accelerator": "GPU T4 x2 (one GPU used for training)",
+  "historical_evaluation_draft": "https://www.kaggle.com/code/arihantnarayanankar/audio-deepfake-m2-historical-la-evaluation/edit",
+  "historical_evaluation_status": "private draft prepared; waiting for M2 output",
+  "synthetic_feasibility": {
+    "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "torch": "2.11.0+cu128",
+    "initial_cpu_outputs_exact_m1": true,
+    "optimizer_resumed": true,
+    "gate_learned": true,
+    "clips_per_second": [
+      7.2,
+      8.74
+    ],
+    "peak_reserved_mib": [
+      4826,
+      4922
+    ]
+  }
+}

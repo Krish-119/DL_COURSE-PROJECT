@@ -1,0 +1,93 @@
+{
+  "name": "ASVspoof 5 Track 1 speaker-paired pilot",
+  "split": "Fresh external test",
+  "provenance": "Balanced ASVspoof 5 English evaluation subset with genuine/spoof pairs by speaker, one trial per label per speaker. Selected before scoring. Thresholds fixed from the separate ASVspoof 2019 LA calibration split.",
+  "dataset": "ASVspoof 5",
+  "manifest_sha256": "7d0ff71e9635efc5c31430be73723d1dad7b364c76b0ae8c10f48c07a46bff33",
+  "torch": "2.16.0+cpu",
+  "threads": 4,
+  "primary": "M1-Codec minus M1-Clean macro F1",
+  "threshold_rule": "Fixed using a 5% genuine false-flag target on separate calibration IDs",
+  "models": {
+    "M1-Clean": {
+      "best_epoch": 6,
+      "weights_sha256": "88d799d9f5f583df60a41c478d30b2e19aa8222a45be2c5b22ed98f802c23046",
+      "threshold": -1.1767578124999998,
+      "cal_scores_sha256": "f94ca8714b4c24e812b8e90b4d16c95782876a4ff447aafef8dce8c82cff3b8e",
+      "settings_sha256": "5e1a4afc8d2c2dc140d9e1f32a0e1cebc51125d4ea0ecb80506dec82ffe6934e",
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7219923001021833,
+          "dev_eer": 0.2308102345415778
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5528187515169849,
+          "dev_eer": 0.16279069767441856
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.40796049178076277,
+          "dev_eer": 0.08315565031982942
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3229022887261338,
+          "dev_eer": 0.06976744186046513
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.27551118322591844,
+          "dev_eer": 0.046908315565031986
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.24185825986103318,
+          "dev_eer": 0.04584221748400853
+        }
+      ]
+    },
+    "M1-Codec": {
+      "best_epoch": 6,
+      "weights_sha256": "b5e4c11b64ae1ece293c14ccc848478b7da0df019ee3fb8466bc4e4b7432622d",
+      "threshold": -1.2089843749999998,
+      "cal_scores_sha256": "7947b96c91e8eb7742ffd3067a524e6763eb461dec19b20939b70daa079c8f89",
+      "settings_sha256": "28484efcb2b53efb8b8edf268a95238d80ebd900c9de7c2428c172cedbd4d219",
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7192529640072619,
+          "dev_eer": 0.24147121535181237
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5694275469394322,
+          "dev_eer": 0.15031982942430705
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.40837641894434384,
+          "dev_eer": 0.08742004264392324
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3199957325859498,
+          "dev_eer": 0.05232558139534882
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.2804429818928008,
+          "dev_eer": 0.046511627906976716
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.24723734125359068,
+          "dev_eer": 0.03464818763326226
+        }
+      ]
+    }
+  },
+  "evaluator_sha256": "6a4202d4336235d64a39249013da4e0970fbc6a3a05c0a1f007af08880573232",
+  "window_sha256": "1ac272001ff09fdcc3960221f6acf26fa3de023b52cf33ab56d24c80f335f448"
+}

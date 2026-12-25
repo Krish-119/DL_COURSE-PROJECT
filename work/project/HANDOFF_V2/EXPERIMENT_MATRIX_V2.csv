@@ -1,0 +1,14 @@
+exp_id,variant,description,fusion_type,train_dataset,eval_dataset,eval_role,seed,epochs,train_limit,select_limit,params,status,eer,mindcf_or_tdcf,roc_auc,frozen_fpr,ece,notes
+E01,B0,Upstream AASIST baseline (ep 5 selected),componentwise_max,ASVspoof2019_LA,ASVspoof2019_LA_Eval_71237,historical_in_domain,7,6,8192,2048,297866,complete,0.0980265,0.252890,0.965158,0.075731,0.088147,Official bona-logit EER/min t-DCF; AI-margin EER=0.0943830
+E02,M1,Branch readout avg (ep 6 selected),fixed_mean_0.5,ASVspoof2019_LA,ASVspoof2019_LA_Eval_71237,historical_in_domain,7,6,8192,2048,297866,complete,0.0670295,0.185776,0.980605,0.035350,0.105243,Official bona-logit EER/min t-DCF; AI-margin EER=0.0674135
+E03,B0,Upstream AASIST baseline (ep 5 selected),componentwise_max,ASVspoof2019_LA,InTheWild_1200_Audit,historical_diagnostic,7,6,8192,2048,297866,complete,0.371667,0.937167,0.673594,0.965000,0.460714,Retained default; 54 speaker groups; 95% CI [0.3223 0.4250]
+E04,M1,Branch readout avg (ep 6 selected),fixed_mean_0.5,ASVspoof2019_LA,InTheWild_1200_Audit,historical_diagnostic,7,6,8192,2048,297866,complete,0.435000,1.000000,0.604365,0.856667,0.359928,Worse than B0 by +6.33 pp CI [+2.46 +11.01]
+E05,M2,Zero-init convex branch gate,learned_convex_gate,ASVspoof2019_LA,ASVspoof2019_LA_Eval_71237,historical_comparison,7,6,8192,2048,298187,planned_untrained,,,,,,Notebook ready at v2/m2/m2-gate-s7-e6.ipynb; matched manifests
+E06,M2,Zero-init convex branch gate,learned_convex_gate,ASVspoof2019_LA,InTheWild_1200_Audit,historical_comparison,7,6,8192,2048,298187,planned_untrained,,,,,,Compare ranking & threshold shift vs B0/M1
+E07,B0,Baseline frozen reference,componentwise_max,ASVspoof2019_LA,ASVspoof5_Eval,reserved_independent,7,6,8192,2048,297866,pending_data,,,,,,Zenodo 14498691 ODC-By; protocols verified locally
+E08,M1,V1 readout avg frozen reference,fixed_mean_0.5,ASVspoof2019_LA,ASVspoof5_Eval,reserved_independent,7,6,8192,2048,297866,pending_data,,,,,,Zenodo 14498691 ODC-By; audio not local
+E09,M2,Gated readout frozen candidate,learned_convex_gate,ASVspoof2019_LA,ASVspoof5_Eval,reserved_independent,7,6,8192,2048,298187,pending_training_and_data,,,,,,Promotion requires paired cluster-bootstrap CI < 0 vs B0
+E10,B0_M1_M2,Optional WaveFake stress test,compare_all,ASVspoof2019_LA,WaveFake_Zenodo_5642694,candidate_supplementary,7,6,8192,2048,297866-298187,candidate,,,,,,Requires matched genuine controls & speaker checks
+E11,BEST_vs_B0,Multi-seed replication (seeds 19 42),tbd,ASVspoof2019_LA,ASVspoof5_Eval,reserved_independent,19_42,6,8192,2048,tbd,future_ablation,,,,,,Separate from initial M2 gate run
+E12,BEST,Audio augmentation (RawBoost/codec),tbd,ASVspoof2019_LA,ASVspoof5_Eval,reserved_independent,7,6,8192,2048,tbd,future_ablation,,,,,,Separate ablation after E09
+E13,BEST,Multi-segment window inference,tbd,ASVspoof2019_LA,ASVspoof5_Eval,reserved_independent,7,6,8192,2048,tbd,future_ablation,,,,,,Separate ablation for clips > 4.0375 s

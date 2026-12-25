@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "scope": "Synthetic CPU float32 gradient check; no corpus training or accuracy estimate",
+  "seed": 7,
+  "torch": "2.16.0+cpu",
+  "libsndfile": "1.2.2",
+  "samples": 64600,
+  "transform_rms_delta": 0.14145398139953613,
+  "manifest_hashes": {
+    "train": "cc69a34c2b1f2fb0514c4d15f9bb3999df1f68de62e805348f824ef35b63692e",
+    "select": "8622c3ce5241be278b883cf3d493754175cc9b82635223dca97fcf4d59bb738b",
+    "cal": "359440c2252fca924e0c3939962117028d8b6d7382b2c4c72b83fb8d6286a888"
+  },
+  "arms": {
+    "clean": {
+      "shape": [
+        2,
+        2
+      ],
+      "weighted_cross_entropy": 0.3788882791996002,
+      "output_layer_max_abs_update": 0.00010000169277191162,
+      "two_example_step_ms": 2314.0527660000316
+    },
+    "codec": {
+      "shape": [
+        2,
+        2
+      ],
+      "weighted_cross_entropy": 0.37990015745162964,
+      "output_layer_max_abs_update": 0.00010000169277191162,
+      "two_example_step_ms": 2918.715632000044
+    }
+  }
+}

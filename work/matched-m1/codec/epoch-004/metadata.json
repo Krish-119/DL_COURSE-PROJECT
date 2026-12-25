@@ -1,0 +1,21 @@
+{
+  "epoch": 4,
+  "arm": "codec",
+  "variant": "M1",
+  "train_loss": 0.3199957325859498,
+  "training_examples": 8184,
+  "dev_eer": 0.05232558139534882,
+  "seconds": 267.65673448300004,
+  "sha256": "1a3372780c5a7d204f98cdc2e045853325965de75de115c9b60f9ca73f30e55f",
+  "manifest_transform_assignment": {
+    "eligible": {
+      "spoof": 7359,
+      "bona_fide": 833
+    },
+    "assigned": {
+      "spoof": 3747,
+      "bona_fide": 425
+    },
+    "scope": "all manifest IDs before dropping the final batch"
+  }
+}

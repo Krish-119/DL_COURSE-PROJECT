@@ -1,0 +1,1 @@
+{"arm": "clean", "variant": "M1", "epochs": 6, "manifests": {"train": "cc69a34c2b1f2fb0514c4d15f9bb3999df1f68de62e805348f824ef35b63692e", "select": "8622c3ce5241be278b883cf3d493754175cc9b82635223dca97fcf4d59bb738b", "cal": "359440c2252fca924e0c3939962117028d8b6d7382b2c4c72b83fb8d6286a888"}, "transform": "identity", "train_transform_probability": 0}

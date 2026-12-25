@@ -1,0 +1,69 @@
+{
+  "weights_sha256": {
+    "B0": "570efe2abb7c672c928ff3dbe7e15f72b5a326e6f75a1097393f5c5479313ec1",
+    "M1": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405",
+    "M2": "23b6f6242cc94f8d1911534968fd7ea0ad180535d56291dc0110fea48314f4e3"
+  },
+  "calibration_sha256": {
+    "B0": "cb8f44eb231b5288f8159b2cf13b5470248d495550da6c9cb1568cef8d65a911",
+    "M1": "df45242b47a318f8c81c1cbb92cd37fd302105c1432da90671eaabd21081f3d9"
+  },
+  "source_sha256": {
+    "v3/evaluate.py": "ec820091459fbd5be8129bbd5d69b03dd48bd9056aa89e3a086cb1ae0b8fdea7",
+    "v3/windows.py": "1ac272001ff09fdcc3960221f6acf26fa3de023b52cf33ab56d24c80f335f448",
+    "detector/model.py": "190582bc576161fcb2984f34af137b8d816181fdb12521353018651e226a7763",
+    "detector/upstream/AASIST.py": "9e0d3e80937dd0577beea7883098465a479da23a198ebc0d712abcc59b0bec50",
+    "v2/m2/model.py": "40abdf78c0250e99f302bef0a0e3f197005d710d58d89528d39acfbf11c23614",
+    "detector/data.py": "cfaaaca2d92e0b31ecf898239ef058a920b61d2c2013175bd02a7fea6f598891",
+    "detector/evaluate.py": "d15e5d3ba543ef2253bbbcf09d73509d445c34c0c319a3c9375e54f70d818370"
+  },
+  "thresholds": {
+    "B0": 0.0,
+    "M1": 0.0,
+    "M1-3W": 0.0,
+    "M2": 0.0
+  },
+  "archived_thresholds": {
+    "B0": -1.2975676654072557,
+    "M1": -1.1739541205975117
+  },
+  "score": "logit_spoof - logit_bona_fide; higher = spoof",
+  "primary_comparison": "M1-3W minus M1 EER; both share frozen M1 weights",
+  "threshold_rule": "Raw margin >= 0 for spoof on all modes, plus archived B0/M1 LLR=0 audit",
+  "manifest_sha256": "7d0ff71e9635efc5c31430be73723d1dad7b364c76b0ae8c10f48c07a46bff33",
+  "name": "ASVspoof 5 ? Live models",
+  "provenance": "Track 1 evaluation subset. Same 128 clips and 64 speakers as the Clean and Codec M1 study. All four modes use a fixed zero margin. Results are exploratory.",
+  "device": "cpu",
+  "threads": 4,
+  "torch": "2.16.0+cpu",
+  "split": "External labeled pilot",
+  "trial_count": 128,
+  "test_freeze_sha256": "de48ababf16d10226624eed58263205acc800c0b9b0762c10cb8a07ec0ea7bf8",
+  "paired_eer": {
+    "unit": "cluster",
+    "n_groups": 64,
+    "n_boot": 2000,
+    "valid_replicates": 2000,
+    "skipped_single_class": 0,
+    "status": "ok",
+    "eer_a_ci95": [
+      0.171875,
+      0.328125
+    ],
+    "eer_b_ci95": [
+      0.203125,
+      0.375
+    ],
+    "delta_eer_b_minus_a_ci95": [
+      -0.03125,
+      0.09375
+    ]
+  },
+  "modes": [
+    "B0",
+    "M1",
+    "M1-3W",
+    "M2"
+  ],
+  "complete": true
+}

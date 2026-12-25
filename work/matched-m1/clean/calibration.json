@@ -1,0 +1,19 @@
+{
+  "slope": 1.4922538016376279,
+  "intercept": -1.8899822447621868,
+  "valid": true,
+  "reason": "grouped out-of-fold calibration passed",
+  "n_samples": 5235,
+  "n_bonafide": 903,
+  "n_spoof": 4332,
+  "brier": 0.06230400697188137,
+  "nll": 0.21301342159023162,
+  "ece": 0.012077866444492958,
+  "dev_eer_threshold_ai_margin": -1.50048828125,
+  "raw_uncertainty_halfwidth": 0.85830078125,
+  "weights_sha256": "88d799d9f5f583df60a41c478d30b2e19aa8222a45be2c5b22ed98f802c23046",
+  "scores_sha256": "f94ca8714b4c24e812b8e90b4d16c95782876a4ff447aafef8dce8c82cff3b8e",
+  "fit_split": "cal",
+  "method": "balanced affine logistic + grouped OOF validation",
+  "group_count": 8
+}

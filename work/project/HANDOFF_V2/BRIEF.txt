@@ -1,0 +1,259 @@
+GOAL: Transform our existing Audio Deepfake Detection project
+into the strongest scientifically verified and visually professional
+Deep Learning core project achievable with our available resources.
+
+PROJECT LOCATION:
+C:\Users\ariha\Documents\ChatGPT\dl
+
+CREDIT MANAGEMENT
+
+- Use your remaining Astra credits intelligently.
+- Delegate implementation-heavy tasks to Antigravity wherever possible.
+- Use Neon, Helium or Carbon based on availability and suitability.
+- Astra handles research, architecture decisions and critical verification.
+- Avoid repeating completed S1–S10 research and existing experiments.
+- Preserve at least 5% of your remaining usage allowance.
+- Begin preparing the Antigravity handoff before reaching 10%.
+- If exact usage information is unavailable, hand off early.
+- Never wait until you have exhausted all credits.
+
+EXISTING VERIFIED RESULTS
+
+Original AASIST (B0):
+- ASVspoof 2019 EER: 9.80%
+- In-the-Wild EER: 37.17%
+- min t-DCF: 0.2529
+
+Modified AASIST (M1):
+- ASVspoof 2019 EER: 6.70%
+- In-the-Wild EER: 43.50%
+- min t-DCF: 0.1858
+
+Both models have 297,866 trainable parameters.
+Both were trained from scratch.
+The comparison currently uses one training seed.
+
+Preserve the entire working Version 1 project.
+Create the improved version separately with its own versioned
+checkpoints, configuration files and experiment results.
+
+PHASE 1 — INVESTIGATE MODEL WEAKNESSES
+
+Analyze why M1 improved on ASVspoof but performed worse on
+independent real-world audio.
+
+Investigate:
+- Dataset bias and limited training-data diversity.
+- Unseen modern voice generators.
+- Branch fusion and graph attention limitations.
+- Frequency, phase and temporal information.
+- Background noise and compression.
+- Short and long audio processing.
+- Generalization and confidence calibration.
+
+Distinguish measured failure causes from research hypotheses.
+
+PHASE 2 — DEVELOP A BETTER ARCHITECTURE
+
+Develop a candidate M2 architecture using evidence from the
+existing research and new failure analysis.
+
+Consider:
+- Adaptive feature fusion.
+- Multi-resolution spectral feature extraction.
+- Improved graph attention.
+- RawBoost and audio augmentation.
+- Modern training datasets.
+- Multi-segment audio analysis.
+- Improved loss functions and regularization.
+
+Do not blindly implement every technique.
+Choose the most promising changes and evaluate them individually.
+
+All detector weights must be trained from scratch.
+Do not use pretrained encoders or detector weights.
+
+Keep B0 and M1 available at all times.
+Promote M2 only when supported by actual evaluation results.
+
+PHASE 3 — MODERN DATASETS AND TRAINING
+
+Use existing datasets and free Kaggle GPU resources.
+
+Investigate recent licensed English speech deepfake datasets,
+including ASVspoof 5 and suitable modern-generator benchmarks.
+
+Use diverse genuine speech, text-to-speech and voice-converted
+speech for training where feasible.
+
+Maintain separate training, validation and untouched test sets.
+
+Previously evaluated ASVspoof 2019 and In-the-Wild results may
+serve as historical comparisons, but must not be treated as
+untouched final tests after influencing M2 development.
+
+Reserve a new independent test set for final M2 verification.
+
+Measure GPU feasibility before launching expensive training.
+Use resumable checkpoints and preserve every working model.
+
+PHASE 4 — PROFESSIONAL MODEL EVALUATION
+
+Evaluate B0, M1 and M2 using at least three suitable datasets,
+subject to verified access and licensing.
+
+Measure:
+- Equal Error Rate (EER)
+- Accuracy and balanced accuracy
+- Precision, recall and F1-score
+- ROC-AUC and PR-AUC
+- minDCF and actDCF where applicable
+- False-positive and false-negative rates
+- Confusion matrices
+- Cross-dataset generalization
+- Inference latency
+- Parameter count
+- Model size
+- Confidence calibration
+
+Repeat important comparisons with multiple training seeds
+if computational resources permit.
+
+Our primary objective is reduced real-world detection errors,
+not simply higher accuracy on an old benchmark.
+
+Never invent results or claim improvement without evidence.
+
+PHASE 5 — PREMIUM FRONTEND AND DEMONSTRATION
+
+Replace or redesign the basic Streamlit interface with a polished,
+professional research application.
+
+Use a modern frontend connected to the existing local inference
+backend. Prefer React with TypeScript if practical.
+
+Design requirements:
+- Clean light theme.
+- Professional typography using Inter or Poppins.
+- Restrained blue, charcoal and teal accents.
+- Subtle 3D motion and interactive audio visualizations.
+- Smooth transitions and animated waveform analysis.
+- Responsive laptop and desktop layouts.
+- No generic AI-style purple gradients or excessive animation.
+- Preserve offline functionality.
+
+Create the following sections:
+
+1. OVERVIEW DASHBOARD
+   Display actual benchmark results, model versions, training
+   status and a concise research contribution summary.
+
+2. AUDIO ANALYSIS
+   Drag-and-drop WAV, FLAC and supported MP3 files.
+   Audio playback, waveform and spectrogram visualization.
+   One-click analysis.
+   Display likely Human, likely AI-generated or Uncertain.
+   Show calibrated confidence where supported, inference time
+   and the actual audio regions analyzed.
+
+3. MODEL COMPARISON
+   Side-by-side B0, M1 and M2 predictions.
+   Explain which architecture performed better on each benchmark.
+
+4. DATASET BENCHMARKS
+   Dataset selector with results for each evaluated dataset.
+   Clearly display training versus test datasets, trial counts,
+   EER, accuracy, F1-score and other measured metrics.
+
+5. RESEARCH ANALYTICS
+   Confusion matrices, ROC curves, training loss curves,
+   generalization comparisons and failure analysis.
+
+6. MODEL ARCHITECTURE
+   Interactive 3D neural network architecture visualization.
+   Show audio preprocessing, feature extraction, graph attention,
+   fusion and classification.
+   Explain differences between B0, M1 and M2.
+
+7. DEMO MODE
+   A simplified screen for ma'am:
+   Upload audio → Analyze → View result.
+   Keep technical details expandable and optional.
+
+All graphs and numerical results must come from actual saved
+experiment artifacts, not hardcoded or illustrative values.
+
+PHASE 6 — VERIFICATION
+
+Test the complete application end-to-end.
+
+Verify:
+- Audio uploads and playback.
+- All model predictions.
+- Dataset selection.
+- Benchmarks and graphs.
+- Invalid and unsupported audio handling.
+- Offline functionality.
+- Actual inference latency.
+- Existing model compatibility.
+- Windows launcher and installation instructions.
+
+Use automated tests and browser-based testing wherever possible.
+
+PHASE 7 — ANTIGRAVITY HANDOFF
+
+Before Astra reaches its usage reserve, prepare a complete handoff.
+
+Create:
+
+HANDOFF_V2.md
+PROJECT_STATUS_V2.md
+NEXT_TASKS.md
+ARCHITECTURE_V2.md
+EXPERIMENT_MATRIX_V2.csv
+DATASET_MANIFEST.csv
+ENVIRONMENT.md
+MODEL_CHECKPOINTS.json
+RESULTS.json
+UI_SPECIFICATION.md
+KNOWN_ISSUES.md
+ACCEPTANCE_CHECKLIST.md
+
+Create an Antigravity handoff ZIP containing relevant source code,
+configuration files, reports, test scripts and artifact references.
+
+Include:
+- Current project directory.
+- Completed and pending tasks.
+- Exact commands for training and evaluation.
+- Checkpoint locations.
+- Dataset locations and licenses.
+- Kaggle notebook and run references.
+- Verified experimental results.
+- Known errors and reproduction steps.
+- Architecture decisions.
+- Remaining acceptance criteria.
+
+Do not include credentials, API tokens or datasets whose licenses
+prohibit redistribution.
+
+Give me one ready-to-paste Antigravity continuation prompt.
+
+PHASE 8 — FINAL PROJECT DELIVERY
+
+Deliver:
+- Improved trained model or the best verified existing model.
+- Complete premium frontend.
+- Offline inference backend.
+- Three-dataset comparison where feasible.
+- Research results and graphs.
+- Final academic report.
+- Windows one-click launcher.
+- Verified project ZIP.
+- Complete Antigravity handoff package.
+
+Do not sacrifice scientific correctness for attractive numbers.
+Keep the original functioning project recoverable.
+
+Start immediately and continue autonomously using authorized
+local files, existing datasets and free Kaggle resources.

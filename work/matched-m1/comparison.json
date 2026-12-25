@@ -1,0 +1,51 @@
+{
+  "best_by_selection_eer": {
+    "clean": {
+      "epoch": 6,
+      "arm": "clean",
+      "variant": "M1",
+      "train_loss": 0.24185825986103318,
+      "training_examples": 8184,
+      "dev_eer": 0.04584221748400853,
+      "seconds": 267.70560513300006,
+      "sha256": "88d799d9f5f583df60a41c478d30b2e19aa8222a45be2c5b22ed98f802c23046",
+      "manifest_transform_assignment": {
+        "eligible": {
+          "spoof": 7359,
+          "bona_fide": 833
+        },
+        "assigned": {
+          "spoof": 0,
+          "bona_fide": 0
+        },
+        "scope": "all manifest IDs before dropping the final batch"
+      },
+      "artifact": "epoch-006"
+    },
+    "codec": {
+      "epoch": 6,
+      "arm": "codec",
+      "variant": "M1",
+      "train_loss": 0.24723734125359068,
+      "training_examples": 8184,
+      "dev_eer": 0.03464818763326226,
+      "seconds": 267.51606855099953,
+      "sha256": "b5e4c11b64ae1ece293c14ccc848478b7da0df019ee3fb8466bc4e4b7432622d",
+      "manifest_transform_assignment": {
+        "eligible": {
+          "spoof": 7359,
+          "bona_fide": 833
+        },
+        "assigned": {
+          "spoof": 3632,
+          "bona_fide": 395
+        },
+        "scope": "all manifest IDs before dropping the final batch"
+      },
+      "artifact": "epoch-006"
+    }
+  },
+  "delta_selection_eer_codec_minus_clean": -0.011194029850746273,
+  "units": "fraction",
+  "split": "select"
+}

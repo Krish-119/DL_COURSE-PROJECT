@@ -1,0 +1,1 @@
+{"epoch": 2, "arm": "codec", "sha256": "dad817c7cdcc3fc8d0f35759099b22c3f1f786d9d3a1494f594137cf98fe4405", "train_loss": 0.325, "dev_eer": 0.25}

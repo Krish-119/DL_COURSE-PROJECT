@@ -1,0 +1,9 @@
+# Antigravity continuation prompt
+
+Continue the Audio Deepfake Detection V2 project in C:\Users\ariha\Documents\ChatGPT\dl. Read HANDOFF_V2/HANDOFF_V2.md, PROJECT_STATUS_V2.md, NEXT_TASKS.md, ARCHITECTURE_V2.md and the model and dataset manifests. Preserve V1 and the currently verified B0 and M1 checkpoints.
+
+Check the already-committed private M2 Kaggle version 385020012 at https://www.kaggle.com/code/arihantnarayanankar/audio-deepfake-detection-m2-gate-scratch?scriptVersionId=385020012 and recover available epoch artifacts before launching anything. Use free GPU resources, train from scratch, keep the matched ASVspoof 2019 recipe, and validate resume state and manifest parity. Use the existing candidate gate and isolate any follow-up changes. Verify ASVspoof 5 access and licensing, check overlap, then freeze a new independent protocol before evaluation. Treat ASVspoof 2019 and In-the-Wild scores as historical. Report paired EER intervals and frozen-threshold behavior. Leave M2 pending until verified evidence supports promotion and preserve B0 as the available default.
+
+The historical three-way Kaggle evaluation draft is at https://www.kaggle.com/code/arihantnarayanankar/audio-deepfake-m2-historical-la-evaluation/edit with B0, M1 and ASVspoof 2019 attached. After M2 publishes all six epoch artifacts, attach its output to that private draft and commit its frozen calibration and historical evaluation. Keep ASVspoof 5 reserved for a separate final evaluation. See HANDOFF_V2/m2.md for exact commands and versioned paths.
+
+Update results and status with measured values, document blockers and remaining compute, smoke-test the Windows app, and regenerate both ZIPs with python -m v2.verify_release --smoke-extracted after configuring the local Python dependencies. Exclude corpus audio, credentials and private logs from the archives. Hand off early whenever usage or hardware limits constrain verification.
